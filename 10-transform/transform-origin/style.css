@@ -5,6 +5,7 @@ html {
 *,
 *:before,
 *:after {
+  margin: 0;
   box-sizing: inherit;
 }
 
@@ -18,24 +19,74 @@ html {
 
 body {
   min-height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6rem;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  font-family: system-ui, sans-serif;
+  color: var(--charcoal);
+}
+
+.demo {
   display: grid;
-  place-items: center;
+  gap: 0.5rem;
+  justify-items: center;
+}
+
+.demo__code {
+  margin-top: 3rem;
+}
+
+/* De gestippelde rand toont de box voor de transform, de oranje box erna */
+.stage {
+  position: relative;
+  width: 10rem;
+  height: 10rem;
+  outline: 2px dashed var(--polished-pine);
 }
 
 .box {
-  background-color: var(--pumpkin);
   width: 10rem;
   height: 10rem;
+  background-color: var(--pumpkin);
+  rotate: 30deg; /* overal dezelfde rotatie, alleen de origin verschilt */
 }
 
-.box--transformed {
-  /* scale: 1.5; */
-  /* rotate: 45deg; */
-  translate: 10rem;
-  /* the same */
-  /* transform-origin: 0 0; */
-  /* transform-origin: top left; */
-  /* the same */
-  /* transform-origin: 100% 100%; */
-  /* transform-origin: bottom right; */
+.box--center {
+  transform-origin: center; /* de standaardwaarde */
+}
+
+.box--top-left {
+  transform-origin: top left; /* hetzelfde als 0 0 */
+}
+
+.box--bottom-right {
+  transform-origin: 100% 100%; /* hetzelfde als bottom right */
+}
+
+/* Het bolletje toont het punt waarrond de box draait */
+.origin {
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background-color: var(--charcoal);
+  translate: -50% -50%;
+}
+
+.origin--center {
+  top: 50%;
+  left: 50%;
+}
+
+.origin--top-left {
+  top: 0;
+  left: 0;
+}
+
+.origin--bottom-right {
+  top: 100%;
+  left: 100%;
 }

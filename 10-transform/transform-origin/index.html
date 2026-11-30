@@ -1,17 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>transform-origin</title>
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <title>Transition transformation</title>
-</head>
+  <body>
+    <div class="demo">
+      <div class="stage">
+        <div class="box box--center"></div>
+        <span class="origin origin--center"></span>
+      </div>
+      <code class="demo__code">transform-origin: center</code>
+      <p class="demo__result">Standaard: draait rond het midden</p>
+    </div>
 
-<body>
-  <div class="box box--transformed"></div>
-  <div class="box"></div>
-</body>
+    <div class="demo">
+      <div class="stage">
+        <div class="box box--top-left"></div>
+        <span class="origin origin--top-left"></span>
+      </div>
+      <code class="demo__code">transform-origin: top left</code>
+      <p class="demo__result">Draait rond de linkerbovenhoek</p>
+    </div>
 
+    <div class="demo">
+      <div class="stage">
+        <div class="box box--bottom-right"></div>
+        <span class="origin origin--bottom-right"></span>
+      </div>
+      <code class="demo__code">transform-origin: 100% 100%</code>
+      <p class="demo__result">Draait rond de rechteronderhoek</p>
+    </div>
+  </body>
 </html>
