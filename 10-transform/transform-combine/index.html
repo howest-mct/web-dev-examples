@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Transforms combineren</title>
+  </head>
+
+  <body>
+    <section class="group">
+      <h2 class="group__title">Losse properties: volgorde maakt niet uit</h2>
+      <div class="stage">
+        <div class="box box--a">A</div>
+        <code class="stage__code">translate, dan rotate</code>
+      </div>
+      <div class="stage">
+        <div class="box box--b">B</div>
+        <code class="stage__code">rotate, dan translate</code>
+      </div>
+    </section>
+
+    <section class="group">
+      <h2 class="group__title"><code>transform</code>: volgorde maakt wel uit</h2>
+      <div class="stage">
+        <div class="box box--c">C</div>
+        <code class="stage__code">translateX() rotate()</code>
+      </div>
+      <div class="stage">
+        <div class="box box--d">D</div>
+        <code class="stage__code">rotate() translateX()</code>
+      </div>
+    </section>
+  </body>
+</html>

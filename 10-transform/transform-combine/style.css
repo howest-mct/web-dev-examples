@@ -1,0 +1,88 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  margin: 0;
+  box-sizing: inherit;
+}
+
+:root {
+  --charcoal: #233d4dff;
+  --pumpkin: #fe7f2dff;
+  --sunglow: #fcca46ff;
+  --olivine: #a1c181ff;
+  --polished-pine: #619b8aff;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  gap: 3rem;
+  align-content: center;
+  justify-content: center;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+  color: var(--charcoal);
+}
+
+.group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem 12rem;
+}
+
+.group__title {
+  flex-basis: 100%;
+  font-size: 1.25rem;
+}
+
+/* De gestippelde rand toont de originele positie van de box */
+.stage {
+  position: relative;
+  width: 5rem;
+  height: 5rem;
+  margin-bottom: 5rem;
+  outline: 2px dashed var(--polished-pine);
+}
+
+.stage__code {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.5rem;
+  white-space: nowrap;
+}
+
+.box {
+  width: 5rem;
+  height: 5rem;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  background-color: var(--pumpkin);
+}
+
+/* A en B: zelfde properties, andere volgorde. Zelfde resultaat. */
+.box--a {
+  translate: 6rem 0;
+  rotate: 45deg;
+}
+
+.box--b {
+  rotate: 45deg;
+  translate: 6rem 0;
+}
+
+/* C en D: zelfde functies, andere volgorde. Ander resultaat. */
+.box--c {
+  background-color: var(--sunglow);
+  transform: translateX(6rem) rotate(45deg);
+}
+
+.box--d {
+  background-color: var(--sunglow);
+  transform: rotate(45deg) translateX(6rem);
+}

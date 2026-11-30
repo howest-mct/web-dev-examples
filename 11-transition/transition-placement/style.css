@@ -1,0 +1,68 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  margin: 0;
+  box-sizing: inherit;
+}
+
+:root {
+  --charcoal: #233d4dff;
+  --pumpkin: #fe7f2dff;
+  --sunglow: #fcca46ff;
+  --olivine: #a1c181ff;
+  --polished-pine: #619b8aff;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6rem;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  font-family: system-ui, sans-serif;
+  color: var(--charcoal);
+}
+
+.demo {
+  display: grid;
+  gap: 0.5rem;
+  justify-items: center;
+}
+
+.demo__code {
+  margin-top: 2rem;
+}
+
+.box {
+  width: 10rem;
+  height: 10rem;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  background-color: var(--pumpkin);
+}
+
+.box:hover {
+  background-color: var(--polished-pine);
+  rotate: 45deg;
+}
+
+/* Goed: transition op de originele state. Werkt bij hover in en hover uit. */
+.box--default {
+  transition:
+    background-color 600ms ease,
+    rotate 600ms ease;
+}
+
+/* Fout: transition alleen op :hover. Bij hover uit verdwijnt de transition mee. */
+.box--hover:hover {
+  transition:
+    background-color 600ms ease,
+    rotate 600ms ease;
+}
