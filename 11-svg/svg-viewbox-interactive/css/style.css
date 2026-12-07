@@ -1,0 +1,115 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+h1,
+fieldset,
+legend,
+pre {
+  margin: 0;
+  padding: 0;
+}
+
+fieldset {
+  border: 0;
+  min-width: 0;
+}
+
+button,
+input,
+output,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+input[type="range"] {
+  margin: 0;
+  width: 100%;
+}
+
+pre,
+code {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+
+.svgs {
+  display: flex;
+  gap: 100px;
+  flex-direction: column;
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+.controls__group legend {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.demo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  align-items: flex-start;
+}
+
+.stage {
+  min-width: 400px;
+  min-height: 400px;
+}
+
+.stage svg {
+  display: block;
+  background-color: #f4f4f4;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 320px;
+}
+
+.controls__group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.field {
+  display: grid;
+  grid-template-columns: 60px 1fr 40px;
+  align-items: center;
+  gap: 10px;
+}
+
+.field__value {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.controls__reset {
+  align-self: flex-start;
+}
+
+.code {
+  margin: 1rem 0 0;
+  padding: 20px;
+  background-color: #f4f4f4;
+  overflow-x: auto;
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SVG polyline, polygon en path</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <h1>Sleep de punten</h1>
+
+    <div class="demo">
+      <section class="card js-card" data-shape="polyline">
+        <h2>&lt;polyline&gt;</h2>
+        <svg viewBox="-5 -5 110 110" role="img" aria-label="Versleepbare polyline">
+          <path class="js-grid" fill="none" stroke="lightgray" stroke-width="0.3" />
+          <polyline class="js-shape" points="" fill="none" stroke="#1d4ed8" stroke-opacity="0.5" stroke-width="2" />
+          <g class="js-handles"></g>
+        </svg>
+        <pre class="card__code"><code class="js-code"></code></pre>
+      </section>
+
+      <section class="card js-card" data-shape="polygon">
+        <h2>&lt;polygon&gt;</h2>
+        <svg viewBox="-5 -5 110 110" role="img" aria-label="Versleepbare polygon">
+          <path class="js-grid" fill="none" stroke="lightgray" stroke-width="0.3" />
+          <polygon class="js-shape" points="" fill="#93c5fd" fill-opacity="0.5" stroke="#1d4ed8" stroke-opacity="0.5" stroke-width="2" />
+          <g class="js-handles"></g>
+        </svg>
+        <pre class="card__code"><code class="js-code"></code></pre>
+      </section>
+
+      <section class="card js-card" data-shape="path">
+        <h2>&lt;path&gt;</h2>
+        <svg viewBox="-5 -5 110 110" role="img" aria-label="Versleepbare path">
+          <path class="js-grid" fill="none" stroke="lightgray" stroke-width="0.3" />
+          <path class="js-shape" d="" fill="#60a5fa" fill-opacity="0.5" stroke="#1d4ed8" stroke-opacity="0.5" stroke-width="2" />
+          <g class="js-handles"></g>
+        </svg>
+        <pre class="card__code"><code class="js-code"></code></pre>
+      </section>
+    </div>
+
+    <button class="reset js-reset" type="button">Reset</button>
+  </body>
+</html>

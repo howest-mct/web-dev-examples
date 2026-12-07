@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVG viewBox interactief</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <h1>SVG viewport en viewBox</h1>
+
+  <div class="demo">
+    <div class="stage">
+      <svg class="js-svg" width="200" height="200" viewBox="0 0 200 200">
+        <defs>
+          <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+            <path d="M 50 0 H 0 V 50" fill="none" stroke="lightgray" />
+          </pattern>
+        </defs>
+        <rect x="-1000" y="-1000" width="2000" height="2000" fill="url(#grid)" />
+        <rect width="100" height="100" fill="orange" />
+        <rect width="100" height="100" fill="blue" x="100" y="100" />
+      </svg>
+    </div>
+
+    <form class="controls">
+      <fieldset class="controls__group">
+        <legend>Viewport (width en height)</legend>
+        <label class="field">
+          <span class="field__label">width</span>
+          <input class="js-control" type="range" name="width" min="50" max="400" step="10" value="200" />
+          <output class="field__value"></output>
+        </label>
+        <label class="field">
+          <span class="field__label">height</span>
+          <input class="js-control" type="range" name="height" min="50" max="400" step="10" value="200" />
+          <output class="field__value"></output>
+        </label>
+      </fieldset>
+
+      <fieldset class="controls__group">
+        <legend>viewBox (min-x, min-y, width, height)</legend>
+        <label class="field">
+          <span class="field__label">min-x</span>
+          <input class="js-control" type="range" name="minX" min="-200" max="200" step="10" value="0" />
+          <output class="field__value"></output>
+        </label>
+        <label class="field">
+          <span class="field__label">min-y</span>
+          <input class="js-control" type="range" name="minY" min="-200" max="200" step="10" value="0" />
+          <output class="field__value"></output>
+        </label>
+        <label class="field">
+          <span class="field__label">width</span>
+          <input class="js-control" type="range" name="vbWidth" min="50" max="400" step="10" value="200" />
+          <output class="field__value"></output>
+        </label>
+        <label class="field">
+          <span class="field__label">height</span>
+          <input class="js-control" type="range" name="vbHeight" min="50" max="400" step="10" value="200" />
+          <output class="field__value"></output>
+        </label>
+      </fieldset>
+
+      <fieldset class="controls__group">
+        <legend>preserveAspectRatio</legend>
+        <select class="js-par" name="par">
+          <option value="xMidYMid meet" selected>xMidYMid meet (standaard)</option>
+          <option value="xMinYMin meet">xMinYMin meet</option>
+          <option value="xMaxYMax meet">xMaxYMax meet</option>
+          <option value="xMidYMid slice">xMidYMid slice</option>
+          <option value="xMinYMin slice">xMinYMin slice</option>
+          <option value="none">none</option>
+        </select>
+      </fieldset>
+
+      <button class="controls__reset js-reset" type="reset">Reset</button>
+    </form>
+  </div>
+
+  <pre class="code"><code class="js-code"></code></pre>
+</body>
+
+</html>

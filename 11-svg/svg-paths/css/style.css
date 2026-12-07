@@ -1,0 +1,88 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 1rem;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+pre {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+pre,
+code {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+.demo {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card svg {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+  background-color: #f4f4f4;
+  touch-action: none;
+}
+
+.card__code {
+  padding: 10px;
+  background-color: #f4f4f4;
+  overflow-x: auto;
+}
+
+.guide {
+  stroke: crimson;
+  stroke-width: 0.5;
+  stroke-dasharray: 2 2;
+}
+
+.handle {
+  fill: white;
+  stroke: crimson;
+  stroke-width: 1;
+  cursor: grab;
+}
+
+.handle--control {
+  fill: crimson;
+}
+
+.handle:active {
+  cursor: grabbing;
+}
+
+.reset {
+  margin-top: 1rem;
+}
